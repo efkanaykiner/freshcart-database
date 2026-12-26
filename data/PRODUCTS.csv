@@ -1,0 +1,36 @@
+product_id,product_name,category,price,stock_quantity
+1,Organic Bananas,Fruit & Vegetables,2.78,18
+2,Gala Apples,Fruit & Vegetables,4.22,46
+3,Navel Oranges,Fruit & Vegetables,2.67,109
+4,Strawberries 500g,Fruit & Vegetables,3.31,109
+5,Organic Baby Spinach,Fruit & Vegetables,3.78,26
+6,Roma Tomatoes,Fruit & Vegetables,3.77,19
+7,Broccoli Crowns,Fruit & Vegetables,1.57,42
+8,Whole Milk 1L,Dairy & Eggs,1.85,92
+9,Skim Milk 1L,Dairy & Eggs,1.54,40
+10,Organic Oat Milk 1L,Dairy & Eggs,3.93,104
+11,Greek Yogurt 500g,Dairy & Eggs,4.09,43
+12,Butter 250g,Dairy & Eggs,4.35,50
+13,Cheddar Block 400g,Dairy & Eggs,7.24,15
+14,Fresh Mozzarella,Dairy & Eggs,5.28,35
+15,Sourdough Loaf,Bakery,5.09,58
+16,Whole Wheat Bread,Bakery,3.19,42
+17,Baguette,Bakery,3.41,58
+18,Butter Croissants 4,Bakery,4.31,63
+19,Blueberry Muffins 4,Bakery,4.29,59
+20,Cinnamon Rolls 4,Bakery,6.41,118
+21,Burger Buns 8,Bakery,2.59,73
+22,Chicken Breast 1kg,Meat & Seafood,9.68,63
+23,Chicken Thighs 1kg,Meat & Seafood,6.32,52
+24,Beef Mince 500g,Meat & Seafood,9.32,94
+25,Ribeye Steak 300g,Meat & Seafood,19.08,61
+26,Atlantic Salmon Fillet,Meat & Seafood,14.62,105
+27,Large Shrimp 500g,Meat & Seafood,9.49,99
+28,Cod Fillets 400g,Meat & Seafood,9.37,52
+29,Spaghetti 500g,Pantry,2.98,44
+30,Basmati Rice 2kg,Pantry,8.33,63
+31,Chopped Tomatoes 400g,Pantry,1.42,96
+32,Black Beans 400g,Pantry,2.25,35
+33,Chickpeas 400g,Pantry,1.56,41
+34,Peanut Butter,Pantry,5.01,104
+35,Quinoa 500g,Pantry,7.75,97

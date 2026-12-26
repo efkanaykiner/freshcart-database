@@ -1,0 +1,121 @@
+order_id,customer_id,order_date,status,payment_method
+1,13,2025-01-04,Delivered,Digital Wallet
+2,18,2025-01-04,Delivered,Credit Card
+3,26,2025-01-07,Delivered,Credit Card
+4,2,2025-01-12,Delivered,Debit Card
+5,1,2025-01-14,Delivered,Credit Card
+6,22,2025-01-14,Cancelled,Credit Card
+7,2,2025-01-14,Delivered,Digital Wallet
+8,13,2025-01-14,Delivered,Credit Card
+9,4,2025-01-22,Delivered,Debit Card
+10,18,2025-01-26,Delivered,Cash on Delivery
+11,1,2025-02-02,Cancelled,Cash on Delivery
+12,20,2025-02-02,Delivered,Credit Card
+13,14,2025-02-04,Delivered,Credit Card
+14,14,2025-02-13,Delivered,Credit Card
+15,9,2025-02-15,Delivered,Cash on Delivery
+16,7,2025-02-21,Delivered,Digital Wallet
+17,24,2025-02-21,Delivered,Digital Wallet
+18,4,2025-02-22,Delivered,Credit Card
+19,10,2025-02-24,Delivered,Credit Card
+20,29,2025-02-28,Delivered,Digital Wallet
+21,4,2025-03-04,Delivered,Digital Wallet
+22,26,2025-03-07,Delivered,Debit Card
+23,29,2025-03-07,Delivered,Cash on Delivery
+24,5,2025-03-08,Delivered,Debit Card
+25,3,2025-03-11,Delivered,Credit Card
+26,3,2025-03-15,Delivered,Digital Wallet
+27,20,2025-03-18,Cancelled,Credit Card
+28,14,2025-03-24,Delivered,Debit Card
+29,18,2025-03-26,Delivered,Cash on Delivery
+30,28,2025-03-28,Delivered,Credit Card
+31,30,2025-04-03,Delivered,Credit Card
+32,8,2025-04-05,Delivered,Credit Card
+33,26,2025-04-06,Delivered,Debit Card
+34,16,2025-04-08,Cancelled,Credit Card
+35,5,2025-04-09,Delivered,Debit Card
+36,4,2025-04-14,Delivered,Digital Wallet
+37,27,2025-04-15,Delivered,Credit Card
+38,14,2025-04-15,Delivered,Debit Card
+39,2,2025-04-28,Delivered,Credit Card
+40,12,2025-04-30,Delivered,Debit Card
+41,12,2025-05-01,Cancelled,Cash on Delivery
+42,4,2025-05-02,Delivered,Digital Wallet
+43,30,2025-05-04,Delivered,Credit Card
+44,16,2025-05-18,Delivered,Credit Card
+45,3,2025-05-18,Delivered,Credit Card
+46,2,2025-05-21,Delivered,Credit Card
+47,1,2025-05-26,Delivered,Digital Wallet
+48,16,2025-05-27,Delivered,Debit Card
+49,11,2025-05-28,Delivered,Credit Card
+50,19,2025-05-28,Delivered,Digital Wallet
+51,7,2025-06-03,Delivered,Debit Card
+52,24,2025-06-06,Delivered,Credit Card
+53,26,2025-06-07,Delivered,Credit Card
+54,29,2025-06-08,Cancelled,Credit Card
+55,1,2025-06-14,Delivered,Digital Wallet
+56,21,2025-06-16,Delivered,Cash on Delivery
+57,5,2025-06-16,Delivered,Debit Card
+58,11,2025-06-25,Delivered,Digital Wallet
+59,23,2025-06-28,Delivered,Debit Card
+60,1,2025-06-30,Delivered,Credit Card
+61,2,2025-07-01,Delivered,Credit Card
+62,25,2025-07-02,Delivered,Credit Card
+63,3,2025-07-06,Delivered,Digital Wallet
+64,2,2025-07-09,Delivered,Digital Wallet
+65,5,2025-07-13,Delivered,Digital Wallet
+66,8,2025-07-13,Delivered,Digital Wallet
+67,15,2025-07-13,Cancelled,Credit Card
+68,10,2025-07-28,Delivered,Credit Card
+69,1,2025-07-29,Delivered,Credit Card
+70,31,2025-07-30,Delivered,Digital Wallet
+71,10,2025-08-10,Delivered,Digital Wallet
+72,26,2025-08-14,Delivered,Credit Card
+73,23,2025-08-15,Cancelled,Debit Card
+74,13,2025-08-18,Delivered,Credit Card
+75,8,2025-08-23,Cancelled,Cash on Delivery
+76,16,2025-08-24,Delivered,Digital Wallet
+77,8,2025-08-26,Cancelled,Cash on Delivery
+78,4,2025-08-26,Delivered,Digital Wallet
+79,13,2025-08-26,Delivered,Digital Wallet
+80,13,2025-08-31,Cancelled,Credit Card
+81,7,2025-09-02,Delivered,Digital Wallet
+82,21,2025-09-05,Delivered,Credit Card
+83,2,2025-09-07,Delivered,Cash on Delivery
+84,31,2025-09-07,Delivered,Digital Wallet
+85,4,2025-09-10,Cancelled,Digital Wallet
+86,25,2025-09-16,Cancelled,Digital Wallet
+87,5,2025-09-19,Delivered,Credit Card
+88,1,2025-09-22,Delivered,Digital Wallet
+89,27,2025-09-23,Delivered,Credit Card
+90,22,2025-09-24,Delivered,Digital Wallet
+91,24,2025-10-02,Delivered,Digital Wallet
+92,6,2025-10-02,Delivered,Credit Card
+93,20,2025-10-02,Delivered,Digital Wallet
+94,12,2025-10-11,Delivered,Debit Card
+95,7,2025-10-16,Delivered,Credit Card
+96,5,2025-10-17,Delivered,Digital Wallet
+97,21,2025-10-18,Delivered,Credit Card
+98,29,2025-10-19,Delivered,Credit Card
+99,10,2025-10-24,Delivered,Credit Card
+100,30,2025-10-30,Delivered,Credit Card
+101,28,2025-11-02,Delivered,Digital Wallet
+102,17,2025-11-03,Delivered,Cash on Delivery
+103,1,2025-11-03,Delivered,Credit Card
+104,11,2025-11-06,Delivered,Debit Card
+105,5,2025-11-06,Delivered,Credit Card
+106,23,2025-11-17,Delivered,Cash on Delivery
+107,28,2025-11-17,Delivered,Debit Card
+108,24,2025-11-20,Delivered,Cash on Delivery
+109,17,2025-11-28,Delivered,Credit Card
+110,18,2025-11-28,Delivered,Cash on Delivery
+111,2,2025-12-03,Delivered,Credit Card
+112,23,2025-12-04,Delivered,Cash on Delivery
+113,23,2025-12-08,Delivered,Credit Card
+114,18,2025-12-08,Delivered,Credit Card
+115,14,2025-12-13,Delivered,Credit Card
+116,3,2025-12-19,Delivered,Digital Wallet
+117,30,2025-12-22,Delivered,Credit Card
+118,3,2025-12-28,Delivered,Debit Card
+119,3,2025-12-29,Delivered,Debit Card
+120,19,2025-12-31,Cancelled,Credit Card
